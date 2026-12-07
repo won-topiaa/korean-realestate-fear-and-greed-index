@@ -1,0 +1,175 @@
+{
+ "issue": "2026-12-07",
+ "from": "2026-11-30",
+ "to": "2026-12-06",
+ "made": "2026-12-07T11:28+09:00",
+ "month": "2026-10",
+ "source": "구글 뉴스 검색 (제목·언론사·날짜·링크만)",
+ "themes": [
+  {
+   "name": "자금",
+   "sub": "금리·대출",
+   "note": "대출 금리가 오르거나 대출 규제가 조이면 이 점수는 공포 쪽으로, 금리가 내리고 대출이 풀리면 탐욕 쪽으로 움직여요.",
+   "score": 15.6,
+   "prev": 14.4,
+   "items": [
+    {
+     "t": "[뉴스토마토프라임] 대출 총량규제 피해자를 찾습니다",
+     "s": "뉴스토마토",
+     "d": "2026-12-02",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1obU5TeTJ0dGVxVkFwbFI0QzVyWjkwdktiN3hIVkNCNVVtUGFrRTJreVJhRjI2b0pfblJVemRsdlhIM3dPZG5uM2F0LThQTERCUmowYnBHTDZkTzZ1M1FWTg?oc=5"
+    },
+    {
+     "t": "서울 집값은 왜 오르는가…신간 '부동산 투자 불변 3대 법칙'",
+     "s": "한국경제",
+     "d": "2026-12-01",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sbFJVb2ZLcXBmLU5pNWxrLVFDdXZmdTZYX09FTk4zQWRTOEoxblZDWlBqY3ZJTFlBVXozRHplTGpqRVZzdjY0ZVBiTEd5VmNtendXM3EwVlpMdw?oc=5"
+    },
+    {
+     "t": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
+     "s": "연합뉴스",
+     "d": "2026-11-30",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZ2YyS1dEUGpuckFmSTBVWWFMN2lseHNmMndKdWtsUXN0VEFRVkpIdXZZS3FlM1A1UUY4NEM4OFB0MVJMWlRpRjBYR1labEJINGoyeTAwdmtBeXc?oc=5"
+    },
+    {
+     "t": "금리 인상, 서울 아파트값 하락 전환 트리거 될까",
+     "s": "경향신문",
+     "d": "2026-11-30",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSG1nX1h3U1ZuNHdqZ3Z1VXNxeXdORkZzTU5pekhFLXFQQWVzaGxRcmNwVEZodjZyZXdaUTBxR3lxWmk3MUlkVDM0NWk3eHZIdTlDZV9IYkRUd9IBX0FVX3lxTE9LcVloV0lhVUFBWE1CY2I0YU9VQVVIZmljTkRMVmd4VVVNN2VRUTFoVmhHZ2dYd0NNeHpTWWtWYndvUVRLdGpIYmxEeUdJOW95bDZQZVY0cUZ6QnZPNDM0?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "가격",
+   "sub": "매매가격",
+   "note": "가격이 빠르게 오르면 탐욕 쪽, 내리면 공포 쪽으로 움직여요.",
+   "score": 53.8,
+   "prev": 58.8,
+   "items": [
+    {
+     "t": "[통계로 보는 부동산] 서울 집값 하락 전환에 매수심리도 뚝…외곽은 여전히 강세",
+     "s": "아주경제",
+     "d": "2026-12-05",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5scldpcS1PbE1KQnZ2VTdITXM4MjdWU0tkRW93NWVxMmtmajRQSzNoa3B4TkZyaHhQdTd0Q081NlZ2TEtQZ1RETjJZTGRjQmZVU095WmxSbl9hZ9IBWEFVX3lxTE9oeFcxcWhmczNlMkc5UURWYUFKTTdYOVpFQ19OQ3dBa0sxTnVVR1lDZk1HMFNIX2ZsdVAyNlB3Wk9BSTFvak50SElBbTlqUzdNRXVSVEtRU2Y?oc=5"
+    },
+    {
+     "t": "서울 집값 95주 만 떨어졌다는데, KB는 133주째 올랐다고 봤다[부동산360]",
+     "s": "헤럴드경제",
+     "d": "2026-12-04",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qaDR3cmRYMUdoZmR5Qm12QkV0WTBQbmR2My1tTVhxUm5Cd3hMTFZBNWktRXEzblBMblFUU0VGdER1RGtYZXBEdHY1d2ExX296ekc5TFJB?oc=5"
+    },
+    {
+     "t": "140주만에 하락한 서울 아파트…더 떨어질까",
+     "s": "세상을 바꾸는 시민언론 민들레",
+     "d": "2026-12-04",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02ZjNPZEUxOUpMa29TRmFQaVlZbHh0OEs0RUs1RGMxLUF2MnpOeVprOHk0R0NDX2dYd1VaTWFBakNxWFdIQmdzWkRPWTNWYzdYQjJ1QTRkNHc3SWlZWUIzeFd4dUVqVE9FNzlTNQ?oc=5"
+    },
+    {
+     "t": "강남은 확 꺾이고, \"전세 없다\" 외곽은 '생존 매수'...서울 집값 전망은",
+     "s": "머니투데이",
+     "d": "2026-12-04",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XbHNVSG1EZGJaVkRhdF9JVUNXVXpTOVpsQUNtRGMybWRWd25jOWdPNDFZaUhHRmV4WVhtbDl4UTlkR3F1cUE4T09PREs4OGZOMUdfazYyenJhYk94bVJseEFNNTk4dHlJTlHSAW9BVV95cUxQaEFPaDhvLWFteWFoeVoyOGk3ZlBKVzNwQmo2SlltTkRnN3NoZGdscDhtX2pGY21RTGQwaHgzd3NQblVTeFZBVU9LSzU3NHZIalU4c200bU9WTmhxR2p4ZEtvWFhJblFQZ2JSM21ZUXM?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "거래",
+   "sub": "거래량·거래 규제",
+   "note": "거래가 늘면 탐욕 쪽, 줄면 공포 쪽으로 움직여요.",
+   "score": 38.6,
+   "prev": 40.9,
+   "items": [
+    {
+     "t": "서울 아파트 전세 갱신분 3만4천건 내년 만기…보증금 1.7억↑",
+     "s": "연합뉴스",
+     "d": "2026-12-06",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45QmNwbkNxdDVaZ1UzMGRhMkRxSTM4d2VGVUQxdUxBLTRPV1B4LXhuZ0h2Z21sZUVlc2g2VFZYT1ZzcVEzMkdpekM2T09JZ2pEVWdfa2xHS0RZcnfSAWBBVV95cUxPd1J6bllmZHRxUS1QZk9nLVJ2UUN5RnF2ckFGWmJYSFZ5b3JkZ0EwM2NHWTdNVEkweVFsX2dRODhQTjNYLWJRbHl3NlpvaHp6RXc3QXh0Qkk5UE5zT3ZpOXA?oc=5"
+    },
+    {
+     "t": "서울 빌라 거래량 28% 폭증… 아파트값·대출규제 콤보가 부른 ‘풍선효과’",
+     "s": "미디어써치",
+     "d": "2026-12-03",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BR01xdDE1ZUVuS0xHeTlLWEhjeEZrS09iT0JqQUI3MTJ5LWR3b2VaeXlUd0hhMENDVEVnQWZRQ3NaSVBRa0hRa1lRUWJJendZdTFEM0FCZWdST3ZvRnNIY3NLWXlxckpYY1YzbUt0QVU?oc=5"
+    },
+    {
+     "t": "서울 전세 거래량 26.9% 감소, 소형 아파트 청약 비중 역대 최고",
+     "s": "비욘드포스트",
+     "d": "2026-12-03",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93QlEwWGs1YXk0ell4Sno0NHdyU1FMOENRa1czQ0NOREhHQVZONTVpZzJwN2RxYjRzeXlWRlduZnFCSXRqQV9YdFZpLVFSUy0weUU1LUpnMDBsenpWbDkySzkyNXJuUVNJdjhWaXkyWWJiM3hnY3BkSDFlbEU?oc=5"
+    },
+    {
+     "t": "10월 서울 주택 거래 1년 만에 ‘반 토막’…아파트는 61% 감소",
+     "s": "한겨레",
+     "d": "2026-11-30",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95OXNHZXZIRjhjUHpISjhKZmdwdE4zUHF2WWxBTUEwWmFqd3M3MUZ3Rk5qR1gyazZONkFsRmJXR1pVNF9PbUFHTVoyZi1oYXBzNEZ0RFM1dGM1R1JFMGI3N1FQVEdWZ1lL?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "전세",
+   "sub": "전셋값·전세 매물",
+   "note": "전셋값이 오르면 매매로 옮겨 가는 수요가 늘어 탐욕 쪽, 내리면 공포 쪽으로 움직여요.",
+   "score": 87.9,
+   "prev": 91.7,
+   "items": [
+    {
+     "t": "집값 꺾여도 전셋값은 '고공행진'…전세발 매매 반등 재현될까",
+     "s": "연합인포맥스",
+     "d": "2026-12-06",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhS3p4eXhqOC1iV25ZNTRpeHBnNWZNbHRlNWdrOFJmNDc5ZXdGcU1tc1JScmxUVm85elV2MFo0QlB5Y2VlVVgzV2EyOXFXOUxjU2VwY3FsNkRjMGwyWEJCSXdqc244YmVvNDFGdEFnN1lOLXhP?oc=5"
+    },
+    {
+     "t": "“경기도 아파트 전세 매물 1년 새 33% 감소… 집값 안정 대책, 임대시장 영향도 살펴야”",
+     "s": "경기도뉴스포털",
+     "d": "2026-12-04",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWjZmbXF1TUtWajJZLWZQTkE2ak1FdTFZRC1GUXJVNktWNWlNRG5zZXRwczNvWGlSbmNoS1hxREg0VFZ5MGYzUy1JVE5SZWdweVVGc3NBOS1qYkZ4X0pPcmwzWDIzRlFldUhYZFVVMVhta29RdjZ4SnlCa0gzWmRDVlVoTlc?oc=5"
+    },
+    {
+     "t": "서울 아파트 전셋값 2년 새 8500만 원↑…10건 중 3건 갱신청구권",
+     "s": "https://www.2news.co.kr/",
+     "d": "2026-12-02",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WLXBRUUYtY2prcno2UUN1ZmZpYzFLY19UbG1GMmxDWHBSLTlhNFU5LWRPWXJwUUhsWWZkV1gzeGFrYVpHWGRyNlFVbzNtXzhybXZBS0gzTE5DLTJSUWFudzVsRGJXcU1O?oc=5"
+    },
+    {
+     "t": "서울 아파트 입주 4000가구 줄어든다… 내년 수도권 전셋값 3~4% 상승 전망",
+     "s": "Chosunbiz",
+     "d": "2026-12-01",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1VGVGlwa2xWOE1VSV85elFSNE9kQ1p4bHZ5UGV1SXp5a2E1anR0a0J5MUJ2b0VXY2xfaTRwMTVnNHZ2Q1FfS3RzNXJ0cWRYOVZMWU5rUVFjVEQzellTNTIyS3hkSHdSNkd3SDlQdF9pa19aMlM4N19iYmQ5MktaQzlvd1otX0ZJckkwanhqQmVhMHNxRnFwS9IBrAFBVV95cUxONE1sLU1OZlN4aDNCczJiS0hMUFpUOHJmRVNtemlHaE5wUEZaaVFYTnZ2RHQwbFIwQk5nd3Rsd283Q2tmVm83eUQxYTBhSU94UERBMndyNUMzbFBPNUtvRmw1dXRzNWE3QkYwb0lpSF9TaWFWSVRNZ25JbnlZMkpOa1ZHOUYyWkNqdVlFWUt6b1BFUF83LUhka2hjdjk2T2d5cFR1THRqMmxiaXkt?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "공급",
+   "sub": "공급·미분양",
+   "note": "미분양이 쌓이면 공포 쪽, 줄어들면 탐욕 쪽으로 움직여요.",
+   "score": 16.7,
+   "prev": 36.2,
+   "items": [
+    {
+     "t": "서울 기침에 대구는 얼어 죽는다…악성 미분양 1위, 3000가구 돌파",
+     "s": "땅집고",
+     "d": "2026-12-02",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOUVlvQjV3dS1DYzlkTV9TQ1FPcFB3UFMzdFpQLTdmMDdBMWFkOTZxaUFQSnBSYnRGR0xvc212aXlFMko5UTM5V2RPeko4ZEEzU2FaOENZNXhRWkgyT2dBOVBUdk1VYnJ2a2ZXR2J4SzNaajRsQUJUMGNoVFRralHSAXNBVV95cUxNSVdCdE52VE0zYWZoelc5VGgzSDVpbUtEVEhsa1psR2JJSEVGZ1NDeGY4dlU5M1ppQTk3MTdaMWQwVlhoNmJvanlKX1ZtVTJmN2hjWFl3Y3VaYWhTblJEM2laSnlhSXlpNEZmTHVRY1UtMkdr?oc=5"
+    },
+    {
+     "t": "대구 미분양 아파트 4개월 연속 감소…'악성' 여전히 전국 최다",
+     "s": "뉴스1",
+     "d": "2026-11-30",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaQXk3VWpsVVJZVWpKY3FfX2dIOVRWbTdOZnVGX0x1WGIwNTFaSkVYZld6LW5HM1JUQ3VELVh4SzNOekI2dGtEQ19VckxGSFdtMC1HN0luSDJ1TE1xODJJ?oc=5"
+    },
+    {
+     "t": "서울 1~10월 주택 인허가 44% 늘어‥착공도 28% 증가",
+     "s": "MBC 뉴스",
+     "d": "2026-11-30",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zTDFiUkRZc3gtSlhMNC0wek0yREpOQTJPQkVvcEljWjZ3M2VpSVF1UDhIMi1OX3Vid2VkMkQ4ZjNtZm5DOXRFOVBac2cwVzVhNFNvSlZSNWcxNldrX05NY0ZQdnkxX040ZUlHeVVhMUhrXzJ00gF0QVVfeXFMTzJrZWhDa0ZqX1liczlGRTV4d1RhOHRWRndQMTlEekZsbWFvQXMtekdlMlpMcXlqekp0a25ZOHFiOGNiRGEybF9vMGExWllKSkRfQ0JpWGhtazlYTkNhazBTVUFuaWpkbjZRbXFJTlRKOUMxYWg?oc=5"
+    },
+    {
+     "t": "서울 인허가·착공 늘었지만 준공은 감소… 공급 회복 시차 여전",
+     "s": "한국일보",
+     "d": "2026-11-30",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OV3Vxd2dabzVISndZbGhZb0tsQXpwcU03eTg3OEtyYlBBTXdkSTZUdVY2aEM1d21CTFR3UnQyVXNXZHJHU0F4ZHJSVVliSVRJOGFrUVk1LW9WeDNxZE53dU4ycG1KT3ltbDVQQ1Zn0gFzQVVfeXFMTzh6RklRQlg3WS1QbE1iZk02QlU2TlpwRjVERkJyYlNtd1Y0OTBfbkNMdlFOLTZVQWptOUp6MVpTeWdseUJFVlk1Nkdhb0hhc0NBckd5cVJUY25JV0daZkN3SWE5S1BwUkFvc1kzZGlidUZNYw?oc=5"
+    }
+   ]
+  }
+ ]
+}
