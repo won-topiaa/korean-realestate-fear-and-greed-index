@@ -22,7 +22,7 @@ from urllib.parse import quote
 import api_build
 import home_build
 import news_build
-from map.build import render as map_render
+from map.build import SEOUL, render as map_render
 from regions import REGIONS, josa
 
 ROOT = Path(__file__).parent
@@ -321,7 +321,12 @@ if __name__ == "__main__":
         foot += ' · <a href="../report/" style="color:var(--ink)">백테스트 보고서 보기 →</a>' if report else ""
         out = [(FOOT, FOOT + f"\n    <p>{foot}</p>")] if foot else []
         return out + ([(HERO, HERO + f'\n    <p class="m-hide" style="margin:2px 0 4px">{btn}</p>')] if btn else [])
-    wrap(ROOT / "map" / "index.html", SITE / "seoul" / "index.html",
+    updated = json.loads((ROOT / "results_zone" / "update_summary.json").read_text())["run"][:8]
+    seoul_data = json.loads((ROOT / "results_zone" / "map_data.json").read_text())
+    seoul_data["updated"] = updated
+    seoul_src = ROOT / "map" / "index.html"
+    seoul_src.write_text(map_render(SEOUL, json.dumps(seoul_data, ensure_ascii=False, separators=(",", ":"))))
+    wrap(seoul_src, SITE / "seoul" / "index.html",
          "서울 아파트 시장의 공포와 탐욕을 0~100으로. 5대 권역·25개 구 지도와 2006년부터의 추이, 매달 20일 갱신.",
          inject=map_links("seoul", "서울", report=True),
          skin_args=("../", "지도", ('<header style="display:grid;gap:6px">', "</header>"),
@@ -329,6 +334,7 @@ if __name__ == "__main__":
                     ("bg-map", "50%"), 1180), rq="?r=seoul")
     for rid in home_build.published():  # 공개 기준을 넘은 수도권·광역시 (같은 지도 템플릿)
         d = json.loads((ROOT / "results_region" / f"{rid}.json").read_text())
+        d["updated"] = updated
         nm, sw, n = d["top"], d["sub_word"], len(d["gu_order"])
         OG[f"{rid}/"] = (rid if (ROOT / "assets" / "og" / f"{rid}.jpg").exists() else "home", f"{nm} 아파트 공포탐욕지도")
         src = ROOT / "results_region" / f"page_{rid}.html"

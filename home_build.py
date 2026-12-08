@@ -23,6 +23,7 @@ def published():
 
 def data():
     m = json.loads((ROOT / "results_zone" / "map_data.json").read_text())
+    updated = json.loads((ROOT / "results_zone" / "update_summary.json").read_text())["run"][:8]
     s = m["regions"]["서울"]["score"]
     t = max(i for i, v in enumerate(s) if v is not None)
     p = ROOT / "results_region" / "summary.json"
@@ -41,7 +42,7 @@ def data():
                    else f"{'교차검증 ' if x.get('cross_validated') else ''}정확도 {f2(x.get('acc'))} · 5년 구간 중앙값 {f2(x.get('win_median'))} (기준 0.40 · 0.25)")
             regions.append({"id": rid, "name": d["name"], "prov": d["name"], "status": "wait", "why": why,
                             "sub": f"{len(d['lawd'])}개 {sub_word(rid)}"})
-    return {"map": json.loads((ROOT / "data" / "korea_map.json").read_text()), "month": m["dates"][t], "regions": regions,
+    return {"map": json.loads((ROOT / "data" / "korea_map.json").read_text()), "month": m["dates"][t], "updated": updated, "regions": regions,
             "seoul_names": ["서울", *m["regions"]], "rule": RULE}
 
 

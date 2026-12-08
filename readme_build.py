@@ -44,7 +44,7 @@ def current():
     gus = {g: R[g]["score"][t] for g in m["gu_order"] if R[g]["score"][t] is not None}
     lo, hi = min(gus, key=gus.get), max(gus, key=gus.get)
     rk = sorted((R[g]["rel"]["rank"][t], g) for g in m["gu_order"] if R[g].get("rel") and R[g]["rel"]["rank"][t] is not None)
-    lines = [f"## 현재 현황 ({run[:4]}년 {int(run[4:6])}월 {int(run[6:8])}일 기준)", "", f"### 지금 점수 ({ym[:4]}년 {int(ym[5:7])}월)",
+    lines = [f"## 현재 현황 ({run[:4]}년 {int(run[4:6])}월 {int(run[6:8])}일 갱신)", "", f"### 지금 점수 ({ym[:4]}년 {int(ym[5:7])}월)",
              "| 지역 | 점수 | 구간 |", "|---|---|---|",
              f"| 서울 전체 | {f1(R['서울']['score'][t])} | {band(R['서울']['score'][t])} |",
              f"| 5대 권역 (도심·동북·서북·서남·동남) | {' · '.join(f1(R[z]['score'][t]) for z in zones)} | {' · '.join(band(R[z]['score'][t]) for z in zones)} |",

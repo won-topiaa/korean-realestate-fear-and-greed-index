@@ -359,6 +359,7 @@ function H(tag, attrs, parent, text) {
 const ZONES = Object.keys(D.geo.zones);
 const TOP = D.top || "서울", TOPF = D.top_full || "서울 전체", SUBW = D.sub_word || "구";  // 이 페이지의 지역 (서울·부산 …)과 아래 단위 이름
 const N = D.dates.length;
+const updateDate = (s) => `${s.slice(0, 4)}년 ${+s.slice(4, 6)}월 ${+s.slice(6, 8)}일`;
 const BANDS = [[0, 25, "극단적 공포", "var(--band-fear-strong)"], [25, 45, "공포", "var(--band-fear-soft)"], [45, 55, "중립", "var(--band-neutral)"], [55, 75, "탐욕", "var(--band-greed-soft)"], [75, 100, "극단적 탐욕", "var(--band-greed-strong)"]];
 const LABEL_POS = { 도심권: [450, 372], 서북권: [296, 258], 동북권: [560, 205], 서남권: [236, 470], 동남권: [612, 498] };
 // 구간은 화면에 보이는 반올림 점수로 정한다 (44.8 → '45 · 중립', 범례 45~55와 맞게). 바늘·막대 위치는 원래 값 그대로
@@ -380,7 +381,10 @@ const ym = (s) => s.slice(0, 4) + "년 " + String(+s.slice(5, 7)) + "월";
   H("span", { style: "left:0" }, lab, "0 극단적 공포");
   H("span", { style: "left:50%;transform:translateX(-50%)" }, lab, "50 중립");
   H("span", { style: "right:0" }, lab, "극단적 탐욕 100");
-  H("span", { class: "hn-m" }, el, `${ym(D.dates[i])} 기준` + (pv == null ? "" : ` · 지난달 ${Math.round(pv)}에서 ${v >= pv ? "▲" : "▼"} ${Math.abs(Math.round(v - pv))}`));
+  const dateLabel = i === N - 1 && D.updated
+    ? `${updateDate(D.updated)} 갱신 · 점수는 ${ym(D.dates[i])} 기준`
+    : `${ym(D.dates[i])} 기준`;
+  H("span", { class: "hn-m" }, el, dateLabel + (pv == null ? "" : ` · 지난달 ${Math.round(pv)}에서 ${v >= pv ? "▲" : "▼"} ${Math.abs(Math.round(v - pv))}`));
 })();
 const f2 = (v) => (v == null ? "–" : v.toFixed(2));
 const pct = (v) => (v == null ? "–" : (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(1) + "%");
