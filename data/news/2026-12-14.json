@@ -1,0 +1,175 @@
+{
+ "issue": "2026-12-14",
+ "from": "2026-12-07",
+ "to": "2026-12-13",
+ "made": "2026-12-14T18:29+09:00",
+ "month": "2026-10",
+ "source": "구글 뉴스 검색 (제목·언론사·날짜·링크만)",
+ "themes": [
+  {
+   "name": "자금",
+   "sub": "금리·대출",
+   "note": "대출 금리가 오르거나 대출 규제가 조이면 이 점수는 공포 쪽으로, 금리가 내리고 대출이 풀리면 탐욕 쪽으로 움직여요.",
+   "score": 15.6,
+   "prev": 14.4,
+   "items": [
+    {
+     "t": "우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하",
+     "s": "연합뉴스",
+     "d": "2026-12-11",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmanVqNExDSjZYcUYtZUNPUXFSY1kwLWZBUXYtMXVyYVFDUGFtRkl4Q3RTOEttV19KX1A4SjNqY3pxVThQR1FRaVNSTmNNTDlWa3Rrc0pUcVRwRmfSAWBBVV95cUxOeFJXOXRfTERIVGRlWWFEQkliUVV4UGt2WUlWakdOaldsMjQtUHFPWEpRTzBGNVdHbzg2bHJzSGo3bGpMQTVHak1XN01DRjNuQ0E4NHd6enozNDJuTk1zSDg?oc=5"
+    },
+    {
+     "t": "[기획] 기준금리 내년에도 인상 기조…서울 집값도 잡을까",
+     "s": "매일일보",
+     "d": "2026-12-10",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZlQyYm5wRXQwOWJmWmx5aWszdUdlZGl4a3lXY3pHanhtRUttVEJjSkFtT0RTTHFSUU9OVC01bkp3RTBJbjhuTmN6RGJ0WGZHbUUxcjB6bS1XRmtZMjJGYkFmZnM?oc=5"
+    },
+    {
+     "t": "올해 가계대출 누적 48조원 넘어…당국, `고위험 주담대 자본규제`·`지방 DSR 유예` 병행",
+     "s": "매일신문",
+     "d": "2026-12-10",
+     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hX3lPV3phRDFSTy1RYThLLW9SWmdEU0hEU1g0SC1JdGJ6WGk0Vkp5OW52VVJhd0JadUJRYlRKdVA5ZHFsbk5ENUViQTRxZjRELXk5bUxPSTFOeDZ5b2p0Zk5B?oc=5"
+    },
+    {
+     "t": "[김성웅 돋보기] 기준금리 인상에 대한 적절한 대처 필요",
+     "s": "기호일보",
+     "d": "2026-12-08",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yb0RURkI5UE5sdG9kS1I1cmpVZ2E2a1J6Tm14MkpuOFY2VER1WWZqVEV3Y09MMWV5SnRoLXdrYUNPOTJvd0VPXzFXRFVseVRUOFI0dm43TjFVQXVxX3ByQmpVV2t2dTFiYlBIQWZCdw?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "가격",
+   "sub": "매매가격",
+   "note": "가격이 빠르게 오르면 탐욕 쪽, 내리면 공포 쪽으로 움직여요.",
+   "score": 53.8,
+   "prev": 58.8,
+   "items": [
+    {
+     "t": "집값은 떨어지는데 전셋값은 96주째 상승···서울 아파트 시장 ‘탈동조화’",
+     "s": "시사저널e",
+     "d": "2026-12-13",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sSVRaVm45OFZ2ZjAzbTR5QzMtcHRFV2ZDRUFHNnQ1ZFZiRnp5em1jbUJyRGxtenpyWGJmanBidTF2NUZsLWFfYm1pVnFYX1plUTM2a19hX0VNbFlIR0Q5TkdMQ0Nwb3RHZm55Y3dVYUY2Z9IBdkFVX3lxTE53NGU4MWJjNVJRV2ttQnNCVDJuVy0wTjJHdFZqa0F2YThvSHpQOGtaaDNQSGtCLWtxLURGWGJTc3BuSFpBWXlWeGVhZnppZ3RWbWNXWHN0NXNlaHZtdTV0dkVaNC0zUk84TDdUSXZid0IyOG93VXc?oc=5"
+    },
+    {
+     "t": "서울 아파트값 또 떨어졌지만 심상찮은 전월세난 경고음…정부 대책 언제쯤 [주말 Q&A]",
+     "s": "더스쿠프",
+     "d": "2026-12-13",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CRDE1dm9nVy1mcy05cmR5amtZR2o1eFhvS0k2cjRqSkhVczI1Z3ZlbzR4Rzc4ak9ta0dVaW9PRmYydHRrTHVXVm5MQkhaOENCT3lSdXdGV01hdy1tSGlBVUFXWFdqQ1JyS2ttQVRB?oc=5"
+    },
+    {
+     "t": "[알쓸부잡]서울 아파트값, 내린거야 계속 오르는 거야?",
+     "s": "비즈워치",
+     "d": "2026-12-11",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOVNwdXkyVnpUS2JDR1dKaEhiVHdsOWlVdFFkRmQ3OXQ3a2FWUENuVnZmRlVfQ2puVkZCNERlN1d1V2txc3VvdlAtUkVvWE4wNW5qYWYxYVc5bi1TQnY3SjJRWmZDUGxuRmgwOWFQSzM?oc=5"
+    },
+    {
+     "t": "부동산원 \"서울 아파트값 2주째 하락\" vs KB \"134주째 상승\"... 통계 엇갈려",
+     "s": "법률방송뉴스",
+     "d": "2026-12-11",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90ajhodHRRWHVvNWpzUGxQX2FrNVpDV1VjWVFnQnFkcW9vVC1WSWNyVnpPY0o4ZmRjaGtQLXNHRG9GcGhFaWVsdVZtZmpUbXRpcXlpNjUyUkRBbW9rb2pOeEc4MFY?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "거래",
+   "sub": "거래량·거래 규제",
+   "note": "거래가 늘면 탐욕 쪽, 줄면 공포 쪽으로 움직여요.",
+   "score": 38.6,
+   "prev": 40.9,
+   "items": [
+    {
+     "t": "대출 규제·집값 상승에 서울 소형 아파트 거래 비중 늘어",
+     "s": "더구루",
+     "d": "2026-12-12",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pVDcwTHBRei1rb1RLN0ZBWjh0dmVfcFk1dVV0Vm13WWtYaHExckpoakJhTTdWbktiYUhfRGxGM3ZVUUdVTk5uMVBPT2c4LWhyOER1SGZtTTJqTnNxTWJ3YUdubw?oc=5"
+    },
+    {
+     "t": "10·15 대책 후 1년, 서울 규제 묶이자 서울 사람들이 선택한 '서울 턱밑' 아파트는?",
+     "s": "네이버페이 머니스토리",
+     "d": "2026-12-11",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwdFZzd3VaV18zbG11cEhFM0MyWUZhc0pWR3BTV19fRFlsN0VMNzc4Yk44ck1WZU5yd25OYWcwc1hoamloVzZrSXN1TG1mb3UxN1E?oc=5"
+    },
+    {
+     "t": "서울 집값 95주 만에 하락… 토허제 해제론 고개",
+     "s": "조선일보",
+     "d": "2026-12-08",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEhpT0lzREVKY3I1ZExBbVViWmtCNjAyR04zcWc4NUwyRU5aaWpfMlRkUmVNY2h6eW5CNlpmZUJFMHdZM1ZJblc2WlM3QU5Xd3lnMWxZUFBtQjVTSEFQNEFWTEpVMHhkSHR1eDR0eWJWZkVta1M1X3hNM1FLa0w4VlFmRS1SRHNp?oc=5"
+    },
+    {
+     "t": "한강벨트는 매물 쌓이고 외곽은 줄고…서울 아파트 시장 '온도차'",
+     "s": "글로벌이코노믹",
+     "d": "2026-12-07",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDdMTTJKVFpqYlRUN3NrcTVJS09yZmNqbm01WWs0Q1BYUloxck9SS01yMHdOMDFId3NfSF9Cd0FYV2JFLUcxQVNXVlgwUG5GWDl3RC1aZkN2MWpHOHlRdm5jZEZSb1dYeFFrVHR2N1lwc0J0S3h4c0NXUVBmRXVkazFsMUg?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "전세",
+   "sub": "전셋값·전세 매물",
+   "note": "전셋값이 오르면 매매로 옮겨 가는 수요가 늘어 탐욕 쪽, 내리면 공포 쪽으로 움직여요.",
+   "score": 87.9,
+   "prev": 91.7,
+   "items": [
+    {
+     "t": "서울 아파트 전세 매물 늘었지만… 입주장 빼면 갈증 여전",
+     "s": "파이낸셜뉴스",
+     "d": "2026-12-13",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05TG5MSW15ejFubl9sMV9VUXlvZDdZQTFoMHlHUFdrN1VVN3RvQ3JUd05zNm41TXZqNlY5a21QcE5XR0Jzc3EwMU9FRmdJU2pqQ3pPUVg0bzhwZw?oc=5"
+    },
+    {
+     "t": "[기획] 전세·매매 격차 좁힌 '갭축소 지역', 수도권 매수 불씨 되나",
+     "s": "매일일보",
+     "d": "2026-12-07",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GQWJFYjg3Vk1IYjMyM3BnWmIxdUljaFhRSFd0ZTlpVmlWLS1CLU5VSUhya09nOXVvc0kwSW9iSnlFeHFYRHp0UWFabWlObDhsZTBXcHVfaDRfLXhPTmxzeGpibTk?oc=5"
+    },
+    {
+     "t": "“경기도 아파트 전세 매물 1년 새 33% 감소… 집값 안정 대책, 임대시장 영향도 살펴야” ‘2026 경기 주택정책 브리프’ 제2호 공개",
+     "s": "수원뉴스",
+     "d": "2026-12-07",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xUkhvN0l1TkpmeDBrNjF2eGdGdnZMUkk1aWt6bkZLWmNlcHhjWEd2cGFaZS1IaEFSUVpXempUVEQxeko5VjBLRmFHZ2hYQlBKTUM0QW5MQkEwUWpGWk5KQVlJN0ZoZHJiZWhTNW9n?oc=5"
+    },
+    {
+     "t": "5억 이하 30평대 전셋집, 서울에 도봉구만 남았다",
+     "s": "조선일보",
+     "d": "2026-12-07",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLXVtQlZHWGttU2lwQTdjWUFYazB1SG5iY21IbUlCdDRpeGVvQzROcWZKWFhhTjBvNWl4bFlCdDdyRHpqalQ0RFJ2Sk04d3JFRjc2eU8tb3Z2VDV1RWFTeTV2VjNUN2RnRFVVaUtMWkJOMDFGUV9NaVFxcHRISDVyYU5hOFNCUjY4?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "공급",
+   "sub": "공급·미분양",
+   "note": "미분양이 쌓이면 공포 쪽, 줄어들면 탐욕 쪽으로 움직여요.",
+   "score": 16.7,
+   "prev": 36.2,
+   "items": [
+    {
+     "t": "수도권은 착공 전부터 미분양 매입 약속…충청권은 대상서 빠졌다",
+     "s": "대전일보",
+     "d": "2026-12-13",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pYkZneVVlOTdOSGNxX3hMOWI0cWFuWmttVXh2NFBoSnlHM2hUV3R5aU0tYkZ5UlkzUGtRMW04QnpBMmxsbjVPek1pUk45aFdBRGx5UVNOdWQ0MVBFTVU1VjI0Tmtpc1pLWkI2UW9HaU1nYUHSAXNBVV95cUxNaWJGZ3lVZTk3TkhjcV94TDliNHFhblprbVV4djRQaEp5RzNoVFd0eWlNLWJGeVJZM1BrUTFtOEJ6QTJsbG41T3pNaVJOOWhXQURseVFTTnVkNDFQRU1VNVYyNE5raXNaS1pCNlFvR2lNZ2FB?oc=5"
+    },
+    {
+     "t": "수도권 미분양 아파트, LH가 최대 100%로 사준다고? 정부 매입확약 민간택지로 확대 🏗️",
+     "s": "뉴닉",
+     "d": "2026-12-10",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWRjVWNk4xM2xDbXotZnZOREowX0RhNnRDOHQ5aG1ab3lYNU95Rk5HYXdYN2swT1RzRS15SjYydWNHRXJfNVJWRk1ZUlhXRzB4Z0Rv?oc=5"
+    },
+    {
+     "t": "범정부 '주택공급 통합지원센터' 출범…인허가·금융 애로 한곳서 해결",
+     "s": "대한민국 정책브리핑",
+     "d": "2026-12-10",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MTUJsTl9GSURSdXZMYzNnUG9nNnRZYkJ3b1Q5ZnBOdWg2bnBaYnptenhXU1J0Zl9jNzlHZmR0aUxLOWJtNEVtcHRLaEpqcWZqalIwaTJHbmcwNFhUM0wwXzU1bzhjSlBUNzVPYg?oc=5"
+    },
+    {
+     "t": "인허가·자금조달부터 미분양까지…정부, 주택공급 속도 높인다",
+     "s": "파이낸셜포스트",
+     "d": "2026-12-10",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDQjlCMjI0UDV2TzBmMmxOdWsxZnBwUDBvSC1aWkNmU2NNNnVQZmFJd25pVXRlMWlLc2syUTVXclJpc2Z5QWxGZzV2ZXNNMEVZendleEp0WHNrbXJrRDhoOTZBUVBuM0RSTkF5NFotM1ZNeXY3?oc=5"
+    }
+   ]
+  }
+ ]
+}
