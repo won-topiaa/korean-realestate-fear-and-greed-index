@@ -258,7 +258,7 @@ def _fetch_grid(M, months, codes, save=False, deadline=None):
 
     def one(ym, lawd):
         nonlocal n
-        rows = M.fetch(lawd, ym)
+        rows = M.fetch(lawd, ym, deadline=deadline)
         if save:
             M.save_json(M.OUT / f"{lawd}_{ym}.json", rows)  # 끊겨도 반쯤 쓴 파일이 남지 않게
         new.setdefault(ym, []).append((lawd, rows))

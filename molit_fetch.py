@@ -36,20 +36,28 @@ class QuotaExceeded(Exception):
     pass
 
 
-def fetch(lawd, ym):
+def fetch(lawd, ym, deadline=None):
+    """deadline(time.time() 값)이 있으면 다시 시도하기 전에 확인하고, 응답 대기도 남은 시간까지만 한다:
+    재시도까지 합치면 한 곳에 7분 넘게 걸릴 수 있어, 부르는 쪽이 마감 전에 멈추려 해도 강제 한도에 걸릴 수 있었음."""
     KEY = _key()
     items, page = [], 1
     while True:
         url = f"{URL}?serviceKey={KEY}&LAWD_CD={lawd}&DEAL_YMD={ym}&numOfRows=1000&pageNo={page}"
         snippet = ""
         for attempt in range(6):
-            out = subprocess.run(["curl", "-sS", "--http1.1", "-m", "60", url], capture_output=True, text=True)
+            wait = 60
+            if deadline is not None:
+                wait = min(60, int(deadline - time.time()))
+                if wait < 5:
+                    raise RuntimeError(f"{lawd} {ym}: 시간 한도" + (f" · {snippet}" if snippet else ""))
+            out = subprocess.run(["curl", "-sS", "--http1.1", "-m", str(wait), url], capture_output=True, text=True)
             try:
                 root = ET.fromstring(out.stdout)
                 break
             except ET.ParseError:
                 snippet = (out.stdout or out.stderr).replace(KEY, "***")[:160].replace("\n", " ")
-                time.sleep(min(60, 3 * 2 ** attempt))  # 3, 6, 12, 24, 48, 60초
+                pause = min(60, 3 * 2 ** attempt)  # 3, 6, 12, 24, 48, 60초
+                time.sleep(pause if deadline is None else max(0, min(pause, deadline - time.time())))
         else:
             raise RuntimeError(f"{lawd} {ym}: 응답 해석 실패 · {snippet}")
         code = (root.findtext(".//resultCode") or root.findtext(".//returnReasonCode") or "").strip()
