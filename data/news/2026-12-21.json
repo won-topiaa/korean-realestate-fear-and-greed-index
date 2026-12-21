@@ -1,0 +1,175 @@
+{
+ "issue": "2026-12-21",
+ "from": "2026-12-14",
+ "to": "2026-12-20",
+ "made": "2026-12-21T09:22+09:00",
+ "month": "2026-11",
+ "source": "구글 뉴스 검색 (제목·언론사·날짜·링크만)",
+ "themes": [
+  {
+   "name": "자금",
+   "sub": "금리·대출",
+   "note": "대출 금리가 오르거나 대출 규제가 조이면 이 점수는 공포 쪽으로, 금리가 내리고 대출이 풀리면 탐욕 쪽으로 움직여요.",
+   "score": 21.3,
+   "prev": 15.6,
+   "items": [
+    {
+     "t": "성과급 받아도 대출 한도 7500만원 줄 수도…2027년 가계부채 규제 ‘3중 압박’",
+     "s": "리얼캐스트",
+     "d": "2026-12-18",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VekJWcVcyQ1AybEstWjFOb1RqZzRPMnZQTzk3dnZjVkJpaEFfZ1pHeXFMU3VmcWpaLWNvcGlLMGJCMWp2YTZBbU1keGNGQ3FvckgxRzl1Y3R4NDFtQ2JfUVBjRkQ2andG0gFsQVVfeXFMUGlKdnVKUHJOQ2VKVllfTWhJSEtTMVVYbU1tLUtpOEFlMDhLQ05uaEVzR1laaUc0djQ1YXFFVzFEME1qemtRUGhKSlJiY2pXTHY4ZXFaUzIyeEJqcjFvYXAzYVI2MUIzaG9KLXB6?oc=5"
+    },
+    {
+     "t": "10년 고정금리 주담대, 이르면 내년 3월 출시",
+     "s": "조선일보",
+     "d": "2026-12-18",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnY4bHRYWG5waFB4MDB4dEQ0dHlXYWNXdzU0NkN0M2F3TXJsWmNZZWtQbER0WkZzcVBtSzg5VGFTWG9MbDh3am1sOVFlZU91em9XMERZY09BczlpWEJZR2locGFVd0RSZHVFSk1xRTNlZzUyMGNYbGJQcWU1OGdUc1hGTElrZ1NmNF82TWtn?oc=5"
+    },
+    {
+     "t": "은행 예대금리차 0.9%p ‘4년 만에 최저’…기준금리 올라도 대출금리 왜 내리나",
+     "s": "한겨레",
+     "d": "2026-12-16",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpa01qV1FMVmMtc1FPSVBqYjhWek5PejUxMXpXSEFNd0VrNEVRRWNmLTE5ZVdXTUlWN2U5VHdhR1RZbzgxek5MZUVqcGVFbGNQcFEtNEJJNHVwS1pQSGl3bUJodGNuOW8?oc=5"
+    },
+    {
+     "t": "[e키워드] 주담대 위험가중치 최대 4배···11월 가계대출 5.8兆↑",
+     "s": "시사저널e",
+     "d": "2026-12-14",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBWEw5UE8tM3BRUE1YUWFjRjJqcV82MmJRSDRDTkxuUEx4QU1neG5pQzFSaXNWY3ZaTHN3aV9DdUYzWFZJMXN3MDRjdG9zUkxwNVczOHF5b0ZTQnp5MnRJMlJ2ekJHWW42LXRxU0ZsNk85dw?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "가격",
+   "sub": "매매가격",
+   "note": "가격이 빠르게 오르면 탐욕 쪽, 내리면 공포 쪽으로 움직여요.",
+   "score": 48.4,
+   "prev": 53.8,
+   "items": [
+    {
+     "t": "아파트 상승률 추월한 서울 빌라값···‘비아파트’로 향하는 매수세",
+     "s": "시사저널e",
+     "d": "2026-12-18",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFByd2lPZEFCSktaTUZaRnBELWhIVU04M29lSjBrSWRFR3ltVHR5aFNTRzBhbU9nSF9zeEFiWjVva0VPM3pnQzBOR2hReVV1TF83MHFER29GN25nN3pPNWpWV2RpeXI5NUxfQWxIMnNiUGpBZ9IBdkFVX3lxTE9wWkRiSzVYck9WaFJqSXlvQlVfdGYyOEEzQ0dxNkUxN3hSeDFNTFFyMWxsbl9ZSGJkeXFKb2ZIMjFTWW9lMnVfanFVZGZZdkpFVkRWTTVqQkNZZEd2TUR4S2lOejN3MVRRM0hONU1DdHhacGdXbnc?oc=5"
+    },
+    {
+     "t": "강남 집값 떨어지는데 전셋값은 고공행진… 서울 부동산시장 ‘엇박자’",
+     "s": "에너지경제신문",
+     "d": "2026-12-17",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VEoyVnRQQmpKU1YtSGd0NGU0UDBxSmwzZVhhZElqQUhuQkpXMXpTekk2MFBUdnJka0R2TlExUURwWTJxUFZYaDlvYjZCQUhBOEdITUZ0MkxZcEU?oc=5"
+    },
+    {
+     "t": "서울 아파트 매매가격 11월까지 9.16%↑…작년 연간수준 넘어(종합)",
+     "s": "연합뉴스",
+     "d": "2026-12-15",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByXzNSZVVGd0pTWEE2MEUweEJqNkc5OTR6QWltR200aHpsc0Y1RUlpbXZVTnY2V2Qtd0JrX2NpMVlmLXhjSzVkZ0kzRVc0cWI2V0w3TWd3WnRELVHSAWBBVV95cUxNSmdTbkp6dV80TDctZ19OcDhjVlV3Uy1WZjNiQk44ZndhVnZzaGxBSk5hNkJCVG5kQTZCa2ZKS2ZMRGwtdi03SFFpeVJCMVZieVdXblhWU0lNdEdnYmxWczk?oc=5"
+    },
+    {
+     "t": "올해 서울 아파트값 누적 상승률 9% 넘어…상승폭은 넉달 연속 축소",
+     "s": "KBS 뉴스",
+     "d": "2026-12-15",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nc3A0UzNyem5kRUlUdGttWEtWMHN0RWYtcnZwM0ktaFpWUkViOVNralEtQ3NiOThaeFQ0VDQwV2llZlYxMFVkeVIxUGVwME9ibDV3VkN4b3d1TXVxZnFDWWlGNlhGUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "거래",
+   "sub": "거래량·거래 규제",
+   "note": "거래가 늘면 탐욕 쪽, 줄면 공포 쪽으로 움직여요.",
+   "score": 55.7,
+   "prev": 38.6,
+   "items": [
+    {
+     "t": "규제가 바꾼 수도권 아파트 거래 지형도…동탄·구리 '반토막'-병점·남양주 '급증'",
+     "s": "더구루",
+     "d": "2026-12-19",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZMkItZFo3SWZwSEpTMUdaREdtSHNEcVhvdTRtYnhpcGlIZjh4OWZRbXVSZUlhV0VGdG4tcFpnV0xFbmZUVmdobmRsREJ4cEd4VVQyYUVCVGpvNmFjVDdoeWpRUQ?oc=5"
+    },
+    {
+     "t": "서울·경기 12개 지역 토지거래허가구역 6개월 연장",
+     "s": "YTN",
+     "d": "2026-12-18",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DWWZleTdhM3F4bVJSSG9NSmExZTRhS1RjaUhCLVIwLUhWc0dzcXZHZEJ1Qk1ab1ZneUVtQ0pCRG5xMDNtNEktSEZjbHhvU3J0cVpMaWlzc0c4OVJDMnFjX0pMV0ZlSkNLN2xVelB6RQ?oc=5"
+    },
+    {
+     "t": "17억원 떨어진 강남 아파트···서울 아파트 거래량·거래가격 하락전환",
+     "s": "경향신문",
+     "d": "2026-12-15",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12VjZUWk9BalhRa25RS2JNb20tUDZhY3Y5blhHSVNQSXBYMjNpcVBKdXU2R3hxS2FabmVRb3VKckxocWJtQkdWVHc3NDdTaGFpZE5TZm5BVXZ1d9IBX0FVX3lxTFBnNEU1NlJqcUhVNEFWU1lLXzVFRk94MU8xRkt6ZU1DVjJRM1RhTzlrelVJZ2otQk5BWlhwbjI0Uk1FdXNodkZ5cDY4d0ZaNUY0S2hia2JYMGdKQXBhQVlr?oc=5"
+    },
+    {
+     "t": "10월 전국 부동산 매매거래량 7개월 만에 증가…아파트가 반등 주도",
+     "s": "산업일보",
+     "d": "2026-12-15",
+     "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1waS1FdncxeXdNa0VwV0NFR0Fra0gwT19lN0pTblBPdXFLbWJweWdXekJ5Z0d0UGE2NVZKaWdQN1JMay1T?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "전세",
+   "sub": "전셋값·전세 매물",
+   "note": "전셋값이 오르면 매매로 옮겨 가는 수요가 늘어 탐욕 쪽, 내리면 공포 쪽으로 움직여요.",
+   "score": 83.3,
+   "prev": 87.9,
+   "items": [
+    {
+     "t": "서울보다 더 뛰는 경기 전셋값…전세 매물 20% 줄어",
+     "s": "이데일리",
+     "d": "2026-12-20",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeW9McGJGU1RfWThYR0NTZmFHX1Zic01wY2VyU0pHNklUZDhhNWNEUnJocG9hZEo3YUhjTkVndVB2cFZUc0VJVkVETmJJNHZQRmp5b2lOM1NqTmphckttVm1HNmZjT19YTVZYSFIxTzYtR0hSc2x4dS0yalVBOFdZUg?oc=5"
+    },
+    {
+     "t": "하락폭 커진 서울 아파트값, 0.10%↓…전셋값도 상승세 둔화",
+     "s": "뉴스핌",
+     "d": "2026-12-17",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pc1pHRHU4RHRxMmx0WFIwa3NpcXFCeW9TMTRUNFJBZ0JvZ3lpTTdVd3BSZGhCSTVZSG5FYnVXbEc3cWowVXR4OGZMWnBlazJhclRGcWtpbVd2anZr?oc=5"
+    },
+    {
+     "t": "서울 아파트 전세 25% 급감…월세 비중 절반 넘고 노도강 매매 48% 증가",
+     "s": "이투데이",
+     "d": "2026-12-17",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPWG1LWWE2NUVPYlJLb2dfRGlhQ3lCN0JLWG82SjVQaDNLODJoTWdHRDNGc3lVdXJFWlpVVWl4cmwtTWwzRWlmcGYxUUltQk1EOTRueg?oc=5"
+    },
+    {
+     "t": "\"집값 꺾였는데 전셋값은 계속 오르네\"…서울 전세, 97주 연속 상승",
+     "s": "머니투데이",
+     "d": "2026-12-17",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GdFFjRFVFaEdpRFg1U2RsWjVRMkk3MmRWR0ViTlR3aGNpWGRDeDhZdFpsS25KTmF2dW9aUlJKemVGNHR4Uk9fX3E1akIxeDdZRHRpM2UxYV9BZHo0b1g2bDFOb3ZkNEVzbkHSAW9BVV95cUxOY1h3OW9UTGd1cm1DQWlGVmZxSHptTTJZUDgzNmZzUjNySm9lU1otMDZuTnhMNUx4SV9sby1CSWJBa2FDZE9qOTlFXzB6eTZPa0FCTE05YVpvQk56Qm52c2NsaGF1ZHBNTWZTU3ZGaFE?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "공급",
+   "sub": "공급·미분양",
+   "note": "미분양이 쌓이면 공포 쪽, 줄어들면 탐욕 쪽으로 움직여요.",
+   "score": 40.4,
+   "prev": 16.7,
+   "items": [
+    {
+     "t": "정부·서울시 도심 주택 공급 속도전…민간 재개발 탄력·공공 첫 착공",
+     "s": "머니투데이",
+     "d": "2026-12-20",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QclJQaVVtVU9xMXgzSzdWRWlKT1U4MElUZVJURVdVamthbjdOcW1JTmtiajg5a0tIcFN6TndPY19MUklieVR1UzROempEaGJtR3YwcXJ2c0RMeHVjUmx1MlljY2RxWDRwTkHSAW9BVV95cUxOZGt5ZEM4azFtTHFUUmdEYWZxR0MxcEs4LWx6LXJzUVotN2FzQzNMTjRGcEY5ZWpRU1hyQXRic1FxOWpRSG1wNjNMT3ViZ1FwU2NyT3QtRWstT3l4OHZyeTlQMVRZbkk3VjVNZWEtLWM?oc=5"
+    },
+    {
+     "t": "수도권 주택 착공 4만가구 미달 전망…내년 공급 부담 커진다",
+     "s": "이데일리",
+     "d": "2026-12-17",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlJBYUpmQ2dmVkowR09uM3Q5Q0RtS3d5UnUxR3htdTlDeG8tZ1BBdW9qLUxXckZkQzhjMTE1V1RTUmlVOVNycWItOWpFRTVCaWxGSkI3c2h5aVFFbzF1U05ZUlpaUkpvMGczTGx2U0xMSjc3WW5BcW11ZzNFbE1oTw?oc=5"
+    },
+    {
+     "t": "월세 20만 원대 서울 역세권 공공주택 실험… 당정 ′유휴부지 57만 호′ 승부수 통할까",
+     "s": "세계뉴스",
+     "d": "2026-12-16",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VbDdLZ2gwSUNSUlJBd3p4N3JsN3NUSnotZ0h4d0R5bU1CSUthZGczSWlocmY2TjQxeXNRcnM0RlNtb2tna2JQa2dyU2pjWk9vWlFaLWx2VVFYUdIBVEFVX3lxTFBUTDlhS2VGWEoxRzI1cVlqZjczMEpvS0t4d2pjZWRYMW9lN2l6SF9QbWVQbGVaekptalhIX0czWmRROURNYS1uTUN4SUZMYXdRWFk1VA?oc=5"
+    },
+    {
+     "t": "2027년 건설업, 수도권 정비사업이 실적 가른다… 지방 주택사업은 부담",
+     "s": "비즈트리뷴",
+     "d": "2026-12-15",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqQmJLdzlfMXZSM3RoR3pGWTRKYzZidGVkLW4zQlpKVGhUa3l2QkJIRDM1N0kwa2U5MEFjV3cwR0trSjRyVGdkOVM5czktMnluel9qRUVKaGxaSm5DQVF4NV9GUndCRTZmRXQzcGVsSWY?oc=5"
+    }
+   ]
+  }
+ ]
+}
