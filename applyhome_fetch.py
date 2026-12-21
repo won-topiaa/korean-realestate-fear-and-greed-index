@@ -47,6 +47,8 @@ def fetch_all(name, refresh=False):
             raise RuntimeError(f"{name}: {len(rows)}/{j.get('totalCount')}건에서 빈 쪽 (지난 파일 유지)")
         page += 1
         time.sleep(0.3)
+    if not rows and path.exists() and path.stat().st_size > 2:  # 서버가 가끔 0건을 돌려준다 (2026-12-20·21): 빈 목록으로 덮어쓰지 않는다
+        raise RuntimeError(f"{name}: 0건 응답 (지난 파일 유지)")
     tmp = path.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(rows, ensure_ascii=False))
     tmp.replace(path)  # 다 받은 뒤에만 바꿔 씀

@@ -372,8 +372,14 @@ def refresh_bldg():
 
 def refresh_applyhome():
     import applyhome_fetch as A
-    for name in A.APIS:
-        A.fetch_all(name, refresh=True)  # 다 받은 뒤에만 바꿔 씀 (실패하면 지난 파일 유지)
+    bad = []
+    for name in A.APIS:  # 한 표가 실패해도 나머지 표는 받는다
+        try:
+            A.fetch_all(name, refresh=True)  # 다 받은 뒤에만 바꿔 씀 (실패하면 지난 파일 유지)
+        except Exception as e:  # noqa: BLE001
+            bad.append(str(e))
+    if bad:
+        raise RuntimeError("청약홈 일부 실패 (지난 파일 유지): " + " / ".join(bad))
     return "청약홈 (보조 지표)"
 
 
