@@ -67,7 +67,10 @@ def _clean(msg):
 FETCH_BUDGET = {"KB부동산": 15, "한국은행 금리·가계신용·CSI": 8, "네이버 금융 주가": 5, "구글 트렌드": 15,
                 "한국부동산원 R-ONE": 40, "국토부 실거래": 25, "청약홈": 12, "건축물대장": 20,
                 "수도권·광역시 부동산원": 45, "수도권·광역시 KB 시군구": 5, "수도권·광역시 원자료": 10,
-                "수도권·광역시 실거래": 30}  # 분. 평소: R-ONE 11분, 나머지 1~4분
+                "수도권·광역시 실거래": 45}  # 분. 평소: R-ONE 11분, 나머지 1~4분
+# 실거래 두 단계는 위 한도보다 SELF_STOP분 먼저 스스로 멈추고 다 받은 달은 저장한다 (2026-12: 서버가 느려 호출당 약 6초,
+# 수도권·광역시는 한 달에 10분 → 한도에 걸려 강제로 끊기며 받은 석 달까지 버려졌음). 강제로 끊는 한도는 그 뒤의 안전장치.
+SELF_STOP = 3
 
 
 def _child(fn, q):
@@ -237,12 +240,21 @@ def molit_needed(failed):
     return sorted(ym for ym in failed if ym <= cut)
 
 
-def _fetch_grid(M, months, codes, save=False):
+def _months_first_needed(months):
+    """이번 점수에 쓰는 달(molit_needed)을 먼저 받는다: 시간이 모자라 끊겨도 점수에 쓰는 달이 먼저 채워지게."""
+    months = sorted(months, reverse=True)
+    need = set(molit_needed(months))
+    return [m for m in months if m in need] + [m for m in months if m not in need]
+
+
+def _fetch_grid(M, months, codes, save=False, deadline=None):
     """(구·시군구, 달)마다 실거래를 받는다 (refresh_molit·refresh_molit_regions). 한 곳·한 달이 실패해도 나머지는 계속 받고,
     한도가 아닌 실패(잠깐 끊김·덜 온 응답 등)는 한 바퀴 다 돈 뒤 30초 쉬고 한 번 더 받아 본다: 한 구가 잠깐 끊겨 그 달 전체를
     지난 자료로 두는 일이 없게. 한도에 걸리면 남은 곳은 부르지 않는다. save=True면 받은 원자료를 data/raw에도 남긴다.
+    deadline(time.time() 값)을 넘기면 더 부르지 않고 그때까지 받은 것을 돌려준다 (남은 곳·달은 '시간 한도' 실패).
     돌려줌: (호출 수, {달: [(코드, 거래)]}, {달: [실패 사유]})"""
     new, bad, n, quota = {}, {}, 0, False
+    late = lambda: deadline is not None and time.time() > deadline  # noqa: E731
 
     def one(ym, lawd):
         nonlocal n
@@ -259,6 +271,9 @@ def _fetch_grid(M, months, codes, save=False):
             if quota:
                 bad[(ym, lawd)] = f"{lawd} 호출 한도"
                 continue
+            if late():
+                bad[(ym, lawd)] = f"{lawd} 시간 한도"
+                continue
             try:
                 one(ym, lawd)
             except M.QuotaExceeded:
@@ -268,10 +283,12 @@ def _fetch_grid(M, months, codes, save=False):
                 bad[(ym, lawd)] = str(e)[:200]
         miss = sum(k[0] == ym for k in bad)  # 늘어지는지 실행 기록에서 바로 보이게 (예전엔 끝날 때까지 아무 줄도 없었음)
         print(f"  실거래 {ym}: {len(codes) - miss}/{len(codes)}곳 ({time.time() - t0:.0f}초)" + (f" · 실패 예: {next(v for k, v in bad.items() if k[0] == ym)}" if miss else ""), flush=True)
-    if bad and not quota:
+    if bad and not quota and not late():
         print(f"  실거래 {len(bad)}곳·달 다시 받기", flush=True)
         time.sleep(30)
         for ym, lawd in list(bad):
+            if late():
+                break
             try:
                 one(ym, lawd)
                 del bad[(ym, lawd)]
@@ -285,9 +302,15 @@ def _fetch_grid(M, months, codes, save=False):
     return n, new, failed
 
 
-def refresh_molit(back=4):
-    """최근 몇 달은 늦은 신고·해제가 반영되므로 다시 받는다."""
+def _deadline(minutes, name):
+    """스스로 멈출 시각: minutes(이 단계를 감싼 강제 한도, 분)보다 SELF_STOP분 먼저. minutes가 없으면 FETCH_BUDGET[name]."""
+    return time.time() + ((minutes or FETCH_BUDGET[name]) - SELF_STOP) * 60
+
+
+def refresh_molit(back=4, minutes=None):
+    """최근 몇 달은 늦은 신고·해제가 반영되므로 다시 받는다. minutes = 이 단계를 감싼 강제 한도(분)."""
     import molit_fetch as M
+    deadline = _deadline(minutes, "국토부 실거래")
     today = dt.date.today()
     y, m = today.year, today.month
     for _ in range(back):
@@ -296,7 +319,7 @@ def refresh_molit(back=4):
             y, m = y - 1, 12
     start, end = f"{y}{m:02d}", f"{today.year}{today.month:02d}"
     import molit_store
-    n, new, failed = _fetch_grid(M, M.months(start, end), M.SEOUL, save=True)
+    n, new, failed = _fetch_grid(M, _months_first_needed(M.months(start, end)), M.SEOUL, save=True, deadline=deadline)
     complete = {ym: v for ym, v in new.items() if ym not in failed and len(v) == len(M.SEOUL)}
     if not complete:
         raise RuntimeError(f"실거래 갱신 실패 (모든 달) · 예: {next(iter(failed.values()))[0] if failed else '응답 없음'}")
@@ -317,9 +340,11 @@ def refresh_region_src(refresh=True, reb=True, kb=True):
     return msg + (f" · 부동산원에 없는 이름 {len(missing)}개는 시도 값으로" if missing else "")
 
 
-def refresh_molit_regions(back=4):
-    """수도권·광역시 실거래: 저장소에 있는 지역만 최근 몇 달을 다시 받는다 (처음 채우기는 region_fetch.py로 따로)."""
+def refresh_molit_regions(back=4, minutes=None):
+    """수도권·광역시 실거래: 저장소에 있는 지역만 최근 몇 달을 다시 받는다 (처음 채우기는 region_fetch.py로 따로).
+    minutes = 이 단계를 감싼 강제 한도(분)."""
     import molit_fetch as M
+    deadline = _deadline(minutes, "수도권·광역시 실거래")
     import region_store
     from regions import REGIONS
     rids = region_store.regions_in_store()
@@ -333,7 +358,7 @@ def refresh_molit_regions(back=4):
             y, m = y - 1, 12
     start, end = f"{y}{m:02d}", f"{today.year}{today.month:02d}"
     codes = [c for r in rids for c in REGIONS[r]["lawd"]]
-    n, new, failed = _fetch_grid(M, M.months(start, end), codes)
+    n, new, failed = _fetch_grid(M, _months_first_needed(M.months(start, end)), codes, deadline=deadline)
     complete = {ym: v for ym, v in new.items() if ym not in failed and len(v) == len(codes)}
     if not complete:
         raise RuntimeError(f"지역 실거래 갱신 실패 (모든 달) · 예: {next(iter(failed.values()))[0] if failed else '응답 없음'}")

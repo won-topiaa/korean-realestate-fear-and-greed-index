@@ -66,7 +66,7 @@ def main():
     for name, fn in [("서울", P.refresh_molit), ("수도권·광역시", P.refresh_molit_regions)]:
         print(f"{name} 실거래 받기 (시간 한도 {BUDGET[name]}분)", flush=True)
         try:
-            msg = P.with_budget(lambda: fn(back=BACK), BUDGET[name])  # 받은 것은 끝에 한꺼번에 저장하므로, 끊기면 그쪽은 지난 자료 그대로
+            msg = P.with_budget(lambda: fn(back=BACK, minutes=BUDGET[name]), BUDGET[name])  # 한도보다 조금 먼저 스스로 멈추고 다 받은 달은 저장 (강제로 끊기면 그쪽은 지난 자료 그대로)
             ok += 1
             partial |= "일부 실패" in msg
         except RuntimeError as e:  # 모든 달이 실패한 경우만 아무것도 저장하지 않음 (지수에 쓰는 달 실패 알림은 주간엔 상관없음)
