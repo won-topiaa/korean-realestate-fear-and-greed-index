@@ -1,0 +1,175 @@
+{
+ "issue": "2026-12-28",
+ "from": "2026-12-21",
+ "to": "2026-12-27",
+ "made": "2026-12-28T09:57+09:00",
+ "month": "2026-11",
+ "source": "구글 뉴스 검색 (제목·언론사·날짜·링크만)",
+ "themes": [
+  {
+   "name": "자금",
+   "sub": "금리·대출",
+   "note": "대출 금리가 오르거나 대출 규제가 조이면 이 점수는 공포 쪽으로, 금리가 내리고 대출이 풀리면 탐욕 쪽으로 움직여요.",
+   "score": 21.3,
+   "prev": 15.6,
+   "items": [
+    {
+     "t": "5년 전 받은 주담대 금리 ‘껑충’…‘영끌족’ 비상",
+     "s": "KBS 뉴스",
+     "d": "2026-12-27",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iMndERmhzekhPYkFveUZwQWs2WHcwMVZnUXpQMnRQa1R0dG9JYUw4b0JvUjRYVGphc21TT3NhNkhZdDFQM1hfWklSWnBibnhDdUJBT0RhQlNXa3M?oc=5"
+    },
+    {
+     "t": "[이슈체크] 금정과장 3명 배출한 행시 44회…금융위 금정국장에 이동훈",
+     "s": "조세금융신문",
+     "d": "2026-12-24",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBocEgwRVd5Ny03MEo0UmlEcjJqZnlTRzRXWEYwRGNVd0VGazZzUjROQmpObDBPM1hkR1FrdEp0RlZWdzRFOTFFbUFNcXFMQjlob0ZzMjk5Q1hHbXo1dmc4TlJFQTgwdw?oc=5"
+    },
+    {
+     "t": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+     "s": "매일경제",
+     "d": "2026-12-23",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiMWFpZmN2NGJZcFNTVXVad1ZFT0loeWNyQk9VM3JiNExYQ2d3LTdRNV9OLTBnWEpWemMwX0Zrd3V1THRBczluNkpUZ3dCQzlJdWUxNA?oc=5"
+    },
+    {
+     "t": "15억원 초과 주택 주담대 더 까다로워진다",
+     "s": "도시정비",
+     "d": "2026-12-21",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XTFBaWF95VVJhU01XZnBNLVpwYTlydFA5LVFkbHhQZGZWZGlZdDlJbzlpdGRydDRBenZVRDdTRW9vSzZMempPTjc4SEplYXh0QjNXRWwxbWJNQnF2T3hsRy1jWjdfcW9FWVVWQWp30gFyQVVfeXFMT1pEdWVmeXhCXzFLN1JGSnhDVS1RMmt6Si1iRTFwbTVmc0t0ZGZSOTZnMVoxWUVWanF0enVLOUlVNVB1cXNYeWQxSzFnQ2xPb0lYS01HSS0xcHFNcGphSXBpZlItUGpTM2RFS1R4UHpGMGpn?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "가격",
+   "sub": "매매가격",
+   "note": "가격이 빠르게 오르면 탐욕 쪽, 내리면 공포 쪽으로 움직여요.",
+   "score": 48.4,
+   "prev": 53.8,
+   "items": [
+    {
+     "t": "서울 아파트값 상승률 올 들어 최저…집값 하락 전망 확산",
+     "s": "브릿지경제",
+     "d": "2026-12-27",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yR0IyMVA1VHYyTUloLVpSekdBbTRQNUNMX2JDenRSNzdtMUlFX2NzMGpDYXFGV1E2cmcyV1Myc192bjVBVnQxNGVjbGRlSzhLQ3hVMHRMVVhrQQ?oc=5"
+    },
+    {
+     "t": "서울 아파트값 4주째 하락…낙폭 0.11%로 3년 8개월 만에 최대",
+     "s": "공감신문",
+     "d": "2026-12-25",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yR3JGZGRMbWRxaXliQUxKX0U3bDdhd0l1cXFTaTdfLWdhbk91TF9IUDdtRE0xUnl3amN5Nl84LVd5VlhPbTVibUZrVWlmOFNJdnExYjZOdkFPR3dzclRHdWdENHl3bFpB?oc=5"
+    },
+    {
+     "t": "서울 아파트값, 3주째 내리고 전셋값은 97주째 올랐다",
+     "s": "네이버페이 머니스토리",
+     "d": "2026-12-23",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZYVNBUWdSVkp3TzBsVmUzWVZIQ1A5NE5mU1JqMzdiR19ER3VGNnVNd3h3d0lmVV9pS0F2LTVLSkpQdW1SYVJ3dnB3WTNCUlBtRnhpMFBseTg3Zw?oc=5"
+    },
+    {
+     "t": "정부 이어 민간 통계서도 서울 아파트값 내림세 전환",
+     "s": "조선일보",
+     "d": "2026-12-21",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUFJVGpYYjZ6eUpxY1ozUlNFYl9XNldReDRjTVYyTEJwRmJYSF9qT1V3dWdNcmgyWG0xUWhISFR4bE15STNsTTJ1dHJmRVVNaDVsX3VrRl9xLTdiLWVYeGRqbUNJV2ZoRVZRV1NJbVI0WnhRTEU5OFJtSzZQSkdGRW50UFZaVTBa?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "거래",
+   "sub": "거래량·거래 규제",
+   "note": "거래가 늘면 탐욕 쪽, 줄면 공포 쪽으로 움직여요.",
+   "score": 55.7,
+   "prev": 38.6,
+   "items": [
+    {
+     "t": "대출 규제에 서울 아파트 ‘15억 이하’ 쏠림…거래 비중 80% 육박",
+     "s": "동아일보",
+     "d": "2026-12-27",
+     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zRmFYYnN2ZDFYeUI3M0Q2MnVOMExoU2xyNWZuQzMzLXFWLW52cjAtNDVBekkyOEpWaWpnbjYxN2RTRmg3VHk5aGUta1BsM0Y4MDRLV1VsRGpMeGNjZVl2WUdPdFl0bWstenJuODg4NUNES1l1LWfSAWZBVV95cUxPM25XNlFuOGE2T3BLdTcwTWZrZlhEU3MzLU9YUUs3ZzQxd25JZXNEOHdCM1psTlRnWjFUQkNhMld5UnNVZlp3OTBHV1RzSHFuNTZOR0QzeTV5UDNGZTEyV2RDeEFYYXc?oc=5"
+    },
+    {
+     "t": "11월 서울 아파트 매매·전월세 거래량 일제히 급감",
+     "s": "신아일보",
+     "d": "2026-12-23",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JWmo5WmJVNnlOa2l2UlY2TEFmRWZCY0gyLUwweW5id3c1R0JDaDZkdFNSOUdLdHo0ZzBWNElVdVBnM2ZidkRnTkNKck1hckRuQWtaWTc1ZWwwQlZwbDRuOU5Ib1pJdXAzRDRVQ1Awbm0?oc=5"
+    },
+    {
+     "t": "성남시, 국토부 아파트 토지거래허가구역 6개월 연장에 유감 표명",
+     "s": "매일일보",
+     "d": "2026-12-22",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VSlFWM05Oc1VFdHA5UGFzWXBmOTNZTjhUSFhvX2Vid0d6TE5rQUEtaDRMQk40X19CYVM5aXlmZW53Z1dZRmNzWEpmSmFIRnhvZ2hPaURyLWxjd3hJN1NFcDItSWQ?oc=5"
+    },
+    {
+     "t": "서울 거주자 타지역 아파트 매수 5년 만에 최다···증가분 84% 경기 집중",
+     "s": "시사저널e",
+     "d": "2026-12-22",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE56bmpJa1VYZG1zS1hMMTIzRWUzeVNTMEIyZFRDaUh0RUdONXRndk5yZlVRS2JpZVRROG1vMHVna0VyZHZRUzBGZGlWdHp5OGhvUGZKM2VWTGFReXotcldrSmJXMHdhVnJ3QlB3ZEJjcFJ4Z9IBdkFVX3lxTE13T213ZTZOZ0hlRGpTRVQ4RjdnVzdLcW8ta1E5UmhaYTBXN3Z0U21fRlJiQjNsVG9QSXlpalJqMzY4SE45LUQzd25zYkpNcEVIbmUxRGFzVU5vRVh1NEtMLUJMS2sxa1NfUVduejdYLUlXWHpSQ2c?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "전세",
+   "sub": "전셋값·전세 매물",
+   "note": "전셋값이 오르면 매매로 옮겨 가는 수요가 늘어 탐욕 쪽, 내리면 공포 쪽으로 움직여요.",
+   "score": 83.3,
+   "prev": 87.9,
+   "items": [
+    {
+     "t": "서울 전세 매물 늘었지만…절반이 10억 넘어",
+     "s": "매일경제",
+     "d": "2026-12-27",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fYlUtUk1Ra1pnN0k1UzFwd0pNRFNTTHB6VW84VkFfYVVNeDlHOEtyTmlyODhjNE1FS21udzJSQVFveWFxREU0UmhEenM4ZG9hYU9IM093NWM?oc=5"
+    },
+    {
+     "t": "세종 아파트 전셋값 상승률 전국 1위…한은 이전 영향 주목",
+     "s": "대전MBC",
+     "d": "2026-12-24",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtWXZsamdMS3RLR2pNcUc1WkdpZ2tFb01VaVlpYjY2NjAzUWMta1l0bkt3VWN2VDRfSFVkYTB3amxLUnZtUjlTaFJNZU9ZNkk?oc=5"
+    },
+    {
+     "t": "李 대통령 “전월세 물량 늘었다”는데… 전국 아파트 전세 계약 10만건 줄어",
+     "s": "에너지경제신문",
+     "d": "2026-12-23",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbDllYXdmOTJmYXlCb0xnODVkYUQxamt5V0RMajJqTGtDb1NNc3hINHBFNHdvLTA3STIxMmh3MWNGMlAxNndTd3JlLUIyeFRSTV9IaEFBcHhhR2M?oc=5"
+    },
+    {
+     "t": "매매는 꺾여도 전셋값은 올라…서울 전세 매물 어디에 몰렸나",
+     "s": "KPI뉴스",
+     "d": "2026-12-21",
+     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMcmFMMFdWNnpZSkp3MGJDa0RiU0RTNzdLWllxR19CV05GM1ZCcFN5QzRZZVRVckFoWTVKZ3U5QS1lbVRTV3o4akM4WG1DekFqaEFhUkNPY9IBU0FVX3lxTE1DYV85aExaeWVKWDdFXzNnN2V0Y18wTTFWZHFnU0xhQnZOSUhCeWMxTzExMEJrcWdRVENWUVdNZnNVOUxDNjl1T19ucUFBdUNqQWVv?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "공급",
+   "sub": "공급·미분양",
+   "note": "미분양이 쌓이면 공포 쪽, 줄어들면 탐욕 쪽으로 움직여요.",
+   "score": 40.4,
+   "prev": 16.7,
+   "items": [
+    {
+     "t": "오세훈, 3만호 착공 약속 지켰지만… 주택공급 책임 공방 속 ‘서민 전월세난 대책은?’",
+     "s": "천지일보",
+     "d": "2026-12-24",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sVVAxY2pVZkFHYmwwanN0RzFyRk9CbFkyOG85ZjZQOThBdlZQc3JrRVR0WDZCNXliVUREQWFPZzAyWXVDRWpaT1lYSXVORGxWaWFlX2NwcGRwZDZzSXd5N1NPRl9XMVc0WWc?oc=5"
+    },
+    {
+     "t": "오세훈·조유진, 서울 주택공급 책임론 정면충돌…“43만호 사라져” vs “인허가 늘었다”",
+     "s": "https://www.sisaworld.kr/",
+     "d": "2026-12-24",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WZG5xMkVMQTVfRDRrdFhPekhFU1g3YTB1d0NkQTlaMjdaWl9LZ2ZNSXg4UlNxQ2QwNVZWZlJId3h2a1BOUTBQdVRHQ2hCRjAxaE9JcGQ0c3U1ZlFRdDdlMzZNLVlZalFseWc?oc=5"
+    },
+    {
+     "t": "서울시 올해 정비사업 3만호 착공 목표 달성...주택 공급 속도전",
+     "s": "BBS불교방송",
+     "d": "2026-12-24",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tODNqc1dIX3Bpb3o1ME44cWhDZ3lWSWd6bmNEZVktSlJWNUJ5WEd2QWg5bFd1UEozcHplWGRqcmpyRmZwR3JHMXVkdVNOZERKNjBVa2o2dmlYU21oWWJ5Z1h6eFdTOGkxTWxz?oc=5"
+    },
+    {
+     "t": "LH, 수도권 민간택지 미분양도 매입확약…최대 100% 매입",
+     "s": "전기신문",
+     "d": "2026-12-23",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDMV9DaXpidXltdk1SVDBWb1ktXzMxX0xtZ1NGLVJOMWllaHR6Q0J5dmtqTVFiLXB3cF92UWZndFZTakxNT1djQ0lkdGZGSUxmUzJrMEtYdVhxcVA0bTFvQ19NUnpPTnRUcFc1MtIBcEFVX3lxTE82cmtPdE5XaVpZeHI3YkxNOEN0SDhhc3M2S0ZNdU9NWUVGWDhEOEtQMnByNjBtZ2h6anEwSUpGT3c1UmJOMXYtbkMzNGN6YXI2Wjc0NkZ2eHFGUGRCSERndDFudkMxQzNYbHM4UW00c0Y?oc=5"
+    }
+   ]
+  }
+ ]
+}
