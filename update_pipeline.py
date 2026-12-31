@@ -307,8 +307,9 @@ def _deadline(minutes, name):
     return time.time() + ((minutes or FETCH_BUDGET[name]) - SELF_STOP) * 60
 
 
-def refresh_molit(back=4, minutes=None):
-    """최근 몇 달은 늦은 신고·해제가 반영되므로 다시 받는다. minutes = 이 단계를 감싼 강제 한도(분)."""
+def refresh_molit(back=4, minutes=None, done=(), on_saved=None):
+    """최근 몇 달은 늦은 신고·해제가 반영되므로 다시 받는다. minutes = 이 단계를 감싼 강제 한도(분).
+    done = 이미 받아서 건너뛸 달, on_saved(달 목록) = 저장소에 넣은 직후 부름 (주간 갱신이 못 받은 달부터 이어받게)."""
     import molit_fetch as M
     deadline = _deadline(minutes, "국토부 실거래")
     today = dt.date.today()
@@ -319,11 +320,13 @@ def refresh_molit(back=4, minutes=None):
             y, m = y - 1, 12
     start, end = f"{y}{m:02d}", f"{today.year}{today.month:02d}"
     import molit_store
-    n, new, failed = _fetch_grid(M, _months_first_needed(M.months(start, end)), M.SEOUL, save=True, deadline=deadline)
+    n, new, failed = _fetch_grid(M, _months_first_needed(ym for ym in M.months(start, end) if ym not in done), M.SEOUL, save=True, deadline=deadline)
     complete = {ym: v for ym, v in new.items() if ym not in failed and len(v) == len(M.SEOUL)}
     if not complete:
         raise RuntimeError(f"실거래 갱신 실패 (모든 달) · 예: {next(iter(failed.values()))[0] if failed else '응답 없음'}")
     total = molit_store.replace_months(complete)
+    if on_saved:
+        on_saved(sorted(complete))
     msg = f"실거래 {start}~{end}: {len(complete)}개월 갱신 ({n}회 호출) · 저장소 {total:,}건"
     if failed:
         msg += f" · 일부 실패로 지난 자료 유지: {', '.join(sorted(failed))} (예: {next(iter(failed.values()))[0]})"
@@ -340,9 +343,9 @@ def refresh_region_src(refresh=True, reb=True, kb=True):
     return msg + (f" · 부동산원에 없는 이름 {len(missing)}개는 시도 값으로" if missing else "")
 
 
-def refresh_molit_regions(back=4, minutes=None):
+def refresh_molit_regions(back=4, minutes=None, done=(), on_saved=None):
     """수도권·광역시 실거래: 저장소에 있는 지역만 최근 몇 달을 다시 받는다 (처음 채우기는 region_fetch.py로 따로).
-    minutes = 이 단계를 감싼 강제 한도(분)."""
+    minutes = 이 단계를 감싼 강제 한도(분). done·on_saved는 refresh_molit과 같다."""
     import molit_fetch as M
     deadline = _deadline(minutes, "수도권·광역시 실거래")
     import region_store
@@ -358,11 +361,13 @@ def refresh_molit_regions(back=4, minutes=None):
             y, m = y - 1, 12
     start, end = f"{y}{m:02d}", f"{today.year}{today.month:02d}"
     codes = [c for r in rids for c in REGIONS[r]["lawd"]]
-    n, new, failed = _fetch_grid(M, _months_first_needed(M.months(start, end)), codes, deadline=deadline)
+    n, new, failed = _fetch_grid(M, _months_first_needed(ym for ym in M.months(start, end) if ym not in done), codes, deadline=deadline)
     complete = {ym: v for ym, v in new.items() if ym not in failed and len(v) == len(codes)}
     if not complete:
         raise RuntimeError(f"지역 실거래 갱신 실패 (모든 달) · 예: {next(iter(failed.values()))[0] if failed else '응답 없음'}")
     total = region_store.replace_months(complete)
+    if on_saved:
+        on_saved(sorted(complete))
     msg = f"지역 실거래 {start}~{end}: {len(complete)}개월 갱신 ({n}회 호출, {len(rids)}개 지역) · 저장소 {total:,}건"
     if failed:
         msg += f" · 일부 실패로 지난 자료 유지: {', '.join(sorted(failed))}"
